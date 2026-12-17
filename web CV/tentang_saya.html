@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda</title>
+</head>
+<body>
+
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html" aria-current="page">Tentang Saya</a>
+    <a href="pendidikan.html">Pendidikan</a>
+    <a href="pengalaman.html">Pengalaman</a>
+    <a href="pengalaman_organisasi.html">Pengalaman Organisasi</a>
+    <a href="keahlian.html">Keahlian</a>
+    <a href="sertifikasi.html">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Halo, nama saya Gibran Ikhwana Khaliq!</h1>
+
+    <section class="profil" aria-label="Profil dan data diri">
+        <img class="foto-profil" src="V-assets/Pas Photo 3X4.jpeg" alt="Foto Gibran Ikhwana Khaliq">
+        <div class="data-diri">
+            <h2>Data Diri</h2>
+            <table>
+                <tbody>
+                    <tr><th scope="row">Nama</th><td>Gibran Ikhwana Khaliq</td></tr>
+                    <tr><th scope="row">Tempat, Tanggal Lahir</th><td>Cirebon, 17 Desember 2008</td></tr>
+                    <tr><th scope="row">Jenis Kelamin</th><td>Laki-laki</td></tr>
+                    <tr><th scope="row">Agama</th><td>Islam</td></tr>
+                    <tr><th scope="row">Status</th><td>Belum Menikah</td></tr>
+                    <tr><th scope="row">Alamat</th><td>Jl. Garuda III, No. 61, Desa Sutawinangun, Kec. Kedawung, Kab. Cirebon, Jawa Barat, Indonesia</td></tr>
+                    <tr><th scope="row">No. Telepon</th><td>+62 831-4828-3530</td></tr>
+                    <tr><th scope="row">Email</th><td>gibranik17@gmail.com</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section class="tentang-saya">
+        <h2>Tentang Saya</h2>
+        <p>Saya adalah mahasiswa S1 Teknik Informatika yang memiliki ketertarikan pada perkembangan teknologi, pemrograman, dan inovasi digital.</p>
+        <p>Saya memiliki rasa ingin tahu yang tinggi terhadap bagaimana suatu sistem bekerja, bagaimana sebuah permasalahan dapat dianalisis, serta bagaimana teknologi dapat dimanfaatkan untuk menciptakan solusi yang efektif.</p>
+        <p>Saya menyukai proses belajar yang terstruktur, berpikir secara logis, dan mengeksplorasi berbagai perspektif sebelum mengambil keputusan. Bagi saya, teknologi bukan sekadar alat, melainkan sarana untuk mengembangkan ide dan memberikan kontribusi nyata.</p>
+        <p>Di luar bidang akademik, saya juga memiliki ketertarikan pada desain visual, strategi, permainan catur, serta berbagai topik yang berkaitan dengan kehidupan dan perkembangan masyarakat.</p>
+        <p>Saat ini, saya berfokus membangun fondasi pengetahuan dan keterampilan di bidang informatika, khususnya dalam pengembangan perangkat lunak, teknologi digital dan aspek teknologi lainnya.</p>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        text-align: center;
+        margin: 0 0 24px;
+        font-size: clamp(1.8rem, 5vw, 2.8rem);
+    }
+
+    .profil {
+        display: grid;
+        grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+        align-items: center;
+        gap: 24px;
+        padding: 24px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .foto-profil {
+        display: block;
+        width: 100%;
+        max-width: 220px;
+        margin: 0 auto;
+        border-radius: 10px;
+        object-fit: cover;
+    }
+
+    .data-diri h2,
+    .tentang-saya h2 {
+        margin-top: 0;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    th,
+    td {
+        padding: 8px 6px;
+        text-align: left;
+        vertical-align: top;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    th {
+        width: 38%;
+        white-space: nowrap;
+    }
+
+    .tentang-saya {
+        margin-top: 20px;
+        padding: 24px;
+        line-height: 1.7;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .tentang-saya p:last-child {
+        margin-bottom: 0;
+    }
+
+    @media (max-width: 650px) {
+        body {
+            padding: 16px;
+        }
+
+        .profil {
+            grid-template-columns: 1fr;
+            padding: 20px;
+        }
+
+        .foto-profil {
+            max-height: 260px;
+            width: auto;
+        }
+
+        th {
+            width: 1%;
+            white-space: normal;
+        }
+    }
+</style>
+</body>
+</html>

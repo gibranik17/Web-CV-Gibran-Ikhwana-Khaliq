@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendidikan</title>
+</head>
+<body>
+
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html">Tentang Saya</a>
+    <a href="pendidikan.html" aria-current="page">Pendidikan</a>
+    <a href="pengalaman.html">Pengalaman</a>
+    <a href="pengalaman_organisasi.html">Pengalaman Organisasi</a>
+    <a href="keahlian.html">Keahlian</a>
+    <a href="sertifikasi.html">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Pendidikan</h1>
+    <section class="riwayat-pendidikan" aria-label="Riwayat pendidikan">
+        <article class="pendidikan-item">
+            <img class="gambar-pendidikan logo-sekolah" src="V-assets/Logo_SMKN_1_Kedawung_dulu.jpg" alt="Logo SMK Negeri 1 Kedawung">
+            <h2>SMK Negeri 1 Kedawung</h2>
+            <p class="jurusan">Jurusan Pariwisata</p>
+            <p class="tahun">2023-2026</p>
+            <p>SMK Negeri 1 Kedawung merupakan salah satu sekolah menengah kejuruan negeri unggulan dan tertua di wilayah Cirebon yang berfokus mencetak lulusan siap kerja, berdaya saing, serta berjiwa wirausaha. Berlokasi strategis di Jl. Tuparev No. 12, Kecamatan Kedawung, Kabupaten Cirebon, sekolah ini menyandang status akreditasi A dengan masa tempuh pendidikan selama tiga tahun (kelas X hingga XII).</p>
+            <p>Terdapat berbagai kegiatan ekstrakurikuler untuk pengembangan diri siswa, seperti OSIS, MPK, Paskibra, Pramuka, PMR, Rohis, English Club, Nihongo Kurabu, Mandarin Club, Jurnalistik, Futsal, Basket, Voli, Silat, Karate, Taekwondo, Seni Tari, dan Marching Band.</p>
+        </article>
+        <article class="pendidikan-item">
+            <img class="gambar-pendidikan logo-sekolah" src="V-assets/Logo SMP.jpg" alt="Logo SMP Negeri 5 Kota Cirebon">
+            <h2>SMP Negeri 5 Kota Cirebon</h2>
+            <p class="tahun">2020-2023</p>
+            <p>SMP Negeri 5 Kota Cirebon (akrab dikenal sebagai SPENMA) adalah salah satu sekolah menengah pertama negeri favorit dan terakreditasi A di pusat Kota Cirebon. Didirikan pada 1 April 1979, sekolah berstatus mantan Rintisan Sekolah Bertaraf Internasional (ex-RSBI) ini dikenal memiliki rekam jejak prestasi akademik maupun nonakademik yang kuat serta budaya sekolah sehat dan hijau.</p>
+        </article>
+        <article class="pendidikan-item">
+            <img class="gambar-pendidikan foto-sekolah" src="V-assets/sd.jpg" alt="Gedung SD Negeri 2 Setu Kulon">
+            <h2>SD Negeri 2 Setu Kulon</h2>
+            <p class="tahun">2014-2020</p>
+            <p>SD Negeri 2 Setu Kulon adalah sekolah dasar negeri terakreditasi A yang berlokasi di Desa Setu Kulon, Kecamatan Weru, Kabupaten Cirebon. Sekolah yang berdiri di atas lahan seluas 1.500 m² ini melayani sekitar 473 siswa (kelas I hingga VI) dengan mengusung slogan Bersih, Sehat, Berprestasi.</p>
+        </article>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .riwayat-pendidikan {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .pendidikan-item {
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .gambar-pendidikan {
+        display: block;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+        border-radius: 8px;
+    }
+
+    .logo-sekolah {
+        object-fit: contain;
+    }
+
+    .foto-sekolah {
+        object-fit: cover;
+    }
+
+    .pendidikan-item h2 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+    }
+
+    .pendidikan-item p {
+        line-height: 1.6;
+    }
+
+    .jurusan {
+        margin-bottom: 0;
+    }
+
+    .tahun {
+        margin-top: 6px;
+        color: #6b7280;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .riwayat-pendidikan {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</body>
+</html>

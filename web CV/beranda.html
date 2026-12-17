@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Datang</title>
+</head>
+<body>
+
+    <main class="sambutan">
+        <h1>Website CV</h1>
+        <p class="deskripsi">Website ini berisi informasi tentang Gibran Ikhwana Khaliq.</p>
+        <a class="tombol" href="tentang_saya.html">Buka</a>
+    </main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        display: grid;
+        min-height: 100vh;
+        margin: 0;
+        padding: 24px;
+        place-items: center;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .sambutan {
+        width: min(100%, 680px);
+        padding: 56px 32px;
+        text-align: center;
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgb(0 0 0 / 10%);
+    }
+
+    .label {
+        margin: 0 0 12px;
+        color: #2563eb;
+        font-size: 0.8rem;
+        font-weight: bold;
+        letter-spacing: 0.15em;
+    }
+
+    h1 {
+        margin: 0;
+        font-size: clamp(2.2rem, 8vw, 3.5rem);
+    }
+
+    .deskripsi {
+        margin: 16px 0 28px;
+        color: #6b7280;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .tombol {
+        display: inline-block;
+        padding: 13px 28px;
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        background: #2563eb;
+        border-radius: 8px;
+        transition: background-color 0.2s ease;
+    }
+
+    .tombol:hover,
+    .tombol:focus-visible {
+        background: #1d4ed8;
+    }
+
+    @media (max-width: 480px) {
+        .sambutan {
+            padding: 40px 20px;
+        }
+    }
+</style>
+</body>
+</html>

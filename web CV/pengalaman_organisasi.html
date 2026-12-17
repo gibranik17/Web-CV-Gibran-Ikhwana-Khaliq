@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengalaman Organisasi</title>
+</head>
+<body>
+    
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html">Tentang Saya</a>
+    <a href="pendidikan.html">Pendidikan</a>
+    <a href="pengalaman.html">Pengalaman</a>
+    <a href="pengalaman_organisasi.html" aria-current="page">Pengalaman Organisasi</a>
+    <a href="keahlian.html">Keahlian</a>
+    <a href="sertifikasi.html">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Pengalaman Organisasi</h1>
+    <section class="riwayat-organisasi" aria-label="Riwayat pengalaman organisasi">
+        <article class="organisasi-item">
+            <img class="gambar-organisasi logo-ekskul" src="V-assets/kreabsa.png" alt="Logo Kreabsa">
+            <h2>Ekstrakurikuler Kreabsa (Jurnalistik)</h2>
+            <p class="peran">Divisi Bahasa (Juru Ketik) & Pengurus Ekstrakurikuler</p>
+            <p class="tahun">2023-2025</p>
+            <p>Kreabsa (singkatan dari Kreasi Anak Bahasa dan Sastra / Jurnalistik Kreabsa) adalah ekstrakurikuler jurnalistik, bahasa, sastra, dan media kreatif di SMK Negeri 1 Kedawung, Cirebon.</p>
+            <ul>
+                <li>Mengelola konten media sosial Kreabsa</li>
+                <li>Membuat artikel, berita, dan konten kreatif lainnya</li>
+                <li>Berpartisipasi dalam kegiatan jurnalistik</li>
+            </ul>
+            <p><a href="https://kreabsakdw.blogspot.com/">Klik untuk info lebih lanjut</a></p>
+        </article>
+        <article class="organisasi-item">
+            <h2>Panitia Event Bulan Bahasa</h2>
+            <p class="peran">Tim Akomodasi <span>Kreabsa</span></p>
+            <p class="tahun">2024</p>
+            <p>Bulan Bahasa adalah acara tahunan yang diselenggarakan oleh Kreabsa (Ekstrakurikuler Jurnalistik, Bahasa, dan Sastra) di SMK Negeri 1 Kedawung, Cirebon. Acara ini bertujuan untuk merayakan dan mempromosikan bahasa, sastra, dan kreativitas siswa melalui berbagai kegiatan dan kompetisi.</p>
+            <p>Bulan Bahasa dan Sastra diperingati setiap bulan Oktober untuk mengenang semangat Sumpah Pemuda 28 Oktober 1928 serta memajukan bahasa dan sastra Indonesia.</p>
+            <ul>
+                <li>Membantu dalam persiapan dan pelaksanaan acara Bulan Bahasa</li>
+                <li>Berkoordinasi dengan anggota tim untuk memastikan kelancaran acara</li>
+                <li>Memberikan dukungan logistik dan akomodasi selama acara berlangsung</li>
+            </ul>
+        </article>
+        <article class="organisasi-item">
+            <h2>Panitia Event Get Together</h2>
+            <p class="peran">Tim Desain & Dokumentasi <span>(Acara Jurusan)</span></p>
+            <p class="tahun">2025</p>
+            <p>Acara get together (atau gathering) adalah pertemuan santai untuk mempererat keakraban, silaturahmi, dan komunikasi antaranggota kelompok, seperti keluarga, teman, komunitas, maupun rekan kerja.</p>
+            <ul>
+                <li>Membantu dalam persiapan dan pelaksanaan acara Get Together</li>
+                <li>Berkoordinasi dengan anggota tim untuk memastikan kelancaran acara</li>
+                <li>Memberikan dukungan desain dan dokumentasi selama acara berlangsung</li>
+            </ul>
+        </article>
+        <article class="organisasi-item">
+            <h2>Event MICE</h2>
+            <p class="peran">Asisten Panitia <span>(Acara Jurusan)</span></p>
+            <p class="tahun">2025</p>
+            <p>MICE adalah akronim dari Meeting, Incentive, Convention, and Exhibition (dalam bahasa Indonesia: Pertemuan, Insentif, Konvensi, dan Pameran). Sektor ini merupakan bagian penting dalam industri pariwisata dan perjalanan bisnis.</p>
+            <ul>
+                <li>Mencari sponsor dan dukungan untuk acara MICE</li>
+                <li>Memberikan bantuan tenaga untuk acara</li>
+            </ul>
+        </article>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .riwayat-organisasi {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .organisasi-item {
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .gambar-organisasi {
+        display: block;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+        border-radius: 8px;
+    }
+
+    .logo-ekskul {
+        object-fit: contain;
+    }
+
+    .organisasi-item h2 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+    }
+
+    .organisasi-item p {
+        line-height: 1.6;
+    }
+
+    .organisasi-item ul {
+        padding-left: 20px;
+        line-height: 1.6;
+    }
+
+    .organisasi-item a {
+        color: #2563eb;
+        text-underline-offset: 3px;
+    }
+
+    .organisasi-item a:hover,
+    .organisasi-item a:focus-visible {
+        color: #1d4ed8;
+    }
+
+    .peran {
+        margin-bottom: 0;
+        font-weight: bold;
+    }
+
+    .tahun {
+        margin-top: 6px;
+        color: #6b7280;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .riwayat-organisasi {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+</body>
+</html>

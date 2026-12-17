@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sertifikasi</title>
+</head>
+<body>
+
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html">Tentang Saya</a>
+    <a href="pendidikan.html">Pendidikan</a>
+    <a href="pengalaman.html">Pengalaman</a>
+    <a href="pengalaman_organisasi.html">Pengalaman Organisasi</a>
+    <a href="keahlian.html">Keahlian</a>
+    <a href="sertifikasi.html" aria-current="page">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Sertifikasi</h1>
+    <section class="daftar-sertifikasi" aria-label="Daftar sertifikasi dan penghargaan">
+        <article class="sertifikasi-item">
+            <img class="gambar-sertifikasi" src="V-assets/Sertif Javas tour.jpeg" alt="Sertifikat PKL PT Javas Nararya Sekawan">
+            <h2>PT Javas Nararya Sekawan</h2>
+            <p>Sertifikat Praktik Kerja Lapangan (PKL), 3 Juli–26 September 2025.</p>
+            <p class="keterangan">Hasil: Sangat Baik</p>
+        </article>
+        <article class="sertifikasi-item">
+            <img class="gambar-sertifikasi" src="V-assets/sertif keraton.jpeg" alt="Sertifikat PKL Keraton Kasepuhan">
+            <h2>Keraton Kasepuhan</h2>
+            <p>Sertifikat Praktik Kerja Lapangan (PKL), 29 September–20 Desember 2025.</p>
+            <p class="keterangan">Hasil: Baik</p>
+        </article>
+        <article class="sertifikasi-item">
+            <img class="gambar-sertifikasi" src="V-assets/ujikom.jpeg" alt="Sertifikat kompetensi Basic Reservation dari Sabre">
+            <h2>Basic Reservation (Sabre)</h2>
+            <p>Sertifikat kompetensi dengan skor 87, 22 April 2026.</p>
+        </article>
+        <article class="sertifikasi-item">
+            <img class="gambar-sertifikasi" src="V-assets/Sertif kreabsa.jpeg" alt="Piagam penghargaan Koordinator Facebook Ekstrakurikuler Jurnalistik Kreabsa">
+            <h2>Koordinator Facebook Ekstrakurikuler Jurnalistik Kreabsa</h2>
+            <p>Piagam penghargaan periode 2024/2025.</p>
+        </article>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .daftar-sertifikasi {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .sertifikasi-item {
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .gambar-sertifikasi {
+        display: block;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+        border-radius: 8px;
+        object-fit: contain;
+    }
+
+    .sertifikasi-item h2 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+    }
+
+    .sertifikasi-item p {
+        line-height: 1.6;
+    }
+
+    .keterangan {
+        margin-bottom: 0;
+        margin-top: 6px;
+        color: #6b7280;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .daftar-sertifikasi {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keahlian</title>
+</head>
+<body>
+
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html">Tentang Saya</a>
+    <a href="pendidikan.html">Pendidikan</a>
+    <a href="pengalaman.html">Pengalaman</a>
+    <a href="pengalaman_organisasi.html">Pengalaman Organisasi</a>
+    <a href="keahlian.html" aria-current="page">Keahlian</a>
+    <a href="sertifikasi.html">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Keahlian</h1>
+    <section class="daftar-keahlian" aria-label="Daftar keahlian">
+        <article class="keahlian-item">
+            <img class="gambar-keahlian" src="V-assets/mind.png" alt="Ilustrasi kemampuan berpikir">
+            <h2>Kemampuan Berpikir Analitis, Logis, Strategis dan Problem Solving</h2>
+        </article>
+        <article class="keahlian-item">
+            <img class="gambar-keahlian" src="V-assets/kreativitas.jpg" alt="Ilustrasi kreativitas">
+            <h2>Kreativitas dan Pengembangan Materi Pembelajaran</h2>
+        </article>
+        <article class="keahlian-item">
+            <img class="gambar-keahlian" src="V-assets/komunikasi.jpg" alt="Ilustrasi komunikasi">
+            <h2>Kemampuan Komunikasi dan Penyampaian Informasi</h2>
+        </article>
+        <article class="keahlian-item">
+            <img class="gambar-keahlian" src="V-assets/perencanaan.jpg" alt="Ilustrasi perencanaan">
+            <h2>Kemampuan Perencanaan dan Pengorganisasian</h2>
+        </article>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 1000px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .daftar-keahlian {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .keahlian-item {
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .gambar-keahlian {
+        display: block;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+        border-radius: 8px;
+        object-fit: contain;
+    }
+
+    .keahlian-item h2 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .daftar-keahlian {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengalaman</title>
+</head>
+<body>
+    
+<nav class="tombol" aria-label="Navigasi utama">
+    <a href="tentang_saya.html">Tentang Saya</a>
+    <a href="pendidikan.html">Pendidikan</a>
+    <a href="pengalaman.html" aria-current="page">Pengalaman</a>
+    <a href="pengalaman_organisasi.html">Pengalaman Organisasi</a>
+    <a href="keahlian.html">Keahlian</a>
+    <a href="sertifikasi.html">Sertifikasi</a>
+</nav>
+
+<main>
+    <h1>Pengalaman</h1>
+    <section class="pengalaman" aria-label="Daftar pengalaman kerja">
+        <article class="pengalaman-item">
+            <img class="gambar-pengalaman logo-perusahaan" src="V-assets/javas.png" alt="Logo Javas Tour">
+            <h2>Asisten Agen</h2>
+            <p class="tempat">PT Javas Nararya Sekawan <span>(PKL)</span></p>
+            <p class="tanggal">Juli 2025 - September 2025</p>
+            <ul>
+                <li>Mendata identitas wisatawan umroh
+                <li>Mempromosikan paket umroh</li>
+                <li>Melakukan pelayanan pelanggan dengan ramah dan profesional selama perjalanan</li>
+            </ul>
+        </article>
+        <article class="pengalaman-item">
+            <img class="gambar-pengalaman foto-tempat" src="V-assets/Keraton Kasepuhan.jpg" alt="Foto Keraton Kasepuhan">
+            <h2>Pemandu Lokal</h2>
+            <p class="tempat">Keraton Kasepuhan <span>(PKL)</span></p>
+            <p class="tanggal">September 2025 - November 2025</p>
+            <ul>
+                <li>Memberikan informasi sejarah dan budaya kepada pengunjung sebagai Pemandu Lokal</li>
+                <li>Memimpin dengan mengaturnya regu-rekan PKL agar dapat bekerja secara efektif atas arahan sang pembimbing</li>
+                <li>Memastikan pengalaman pengunjung yang menyenangkan</li>
+                <li>Mempromosikan destinasi wisata</li>
+            </ul>
+        </article>
+        <article class="pengalaman-item">
+            <img class="gambar-pengalaman logo-perusahaan" src="V-assets/max.png" alt="Logo Maxim">
+            <h2>Ojek Mitra</h2>
+            <p class="tempat">Maxim <span>(Freelance)</span></p>
+            <p class="tanggal">Januari 2026 - Sekarang</p>
+            <ul>
+                <li>Mengantarkan penumpang dan barang dengan aman dan tepat waktu</li>
+                <li>Memberikan pelayanan yang ramah dan profesional kepada pelanggan</li>
+            </ul>
+        </article>
+        <article class="pengalaman-item">
+            <img class="gambar-pengalaman logo-perusahaan" src="V-assets/SPX.png" alt="Logo SPX Express">
+            <h2>Kurir Mitra</h2>
+            <p class="tempat">SPX <span>(Part Time)</span></p>
+            <p class="tanggal">Juli 2026 - Agustus 2026</p>
+            <ul>
+                <li>Mengantarkan paket dengan aman dan tepat waktu</li>
+                <li>Memastikan kepuasan pelanggan melalui pelayanan yang baik</li>
+            </ul>
+        </article>
+    </section>
+</main>
+
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        margin: 0;
+        padding: 24px;
+        font-family: Arial, sans-serif;
+        color: #1f2937;
+        background: #f3f4f6;
+    }
+
+    .tombol {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 32px;
+    }
+
+    .tombol a {
+        padding: 10px 16px;
+        color: #1f2937;
+        text-decoration: none;
+        background: white;
+        border-radius: 8px;
+    }
+
+    .tombol a[aria-current="page"] {
+        color: white;
+        background: #2563eb;
+    }
+
+    main {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .pengalaman {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .pengalaman-item {
+        padding: 20px;
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+    }
+
+    .gambar-pengalaman {
+        display: block;
+        width: 100%;
+        height: 150px;
+        margin-bottom: 16px;
+        border-radius: 8px;
+    }
+
+    .logo-perusahaan {
+        object-fit: contain;
+    }
+
+    .foto-tempat {
+        object-fit: cover;
+    }
+
+    .pengalaman-item h2 {
+        margin: 0 0 8px;
+        font-size: 1.15rem;
+    }
+
+    .tempat,
+    .tanggal {
+        margin: 6px 0 0;
+    }
+
+    .tempat span,
+    .tanggal {
+        color: #6b7280;
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 16px;
+        }
+
+        .pengalaman {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+</body>
+</html>
